@@ -1,0 +1,82 @@
+{
+  "/images/earth-2046.png": {
+    "src": "/images/earth-2046-640.avif",
+    "bytes": 19378,
+    "width": 1376,
+    "avif": "/images/earth-2046-640.avif 640w, /images/earth-2046-960.avif 960w, /images/earth-2046.avif 1376w",
+    "webp": "/images/earth-2046-640.webp 640w, /images/earth-2046-960.webp 960w, /images/earth-2046.webp 1376w",
+    "fallback": "/images/earth-2046-960.webp"
+  },
+  "/images/illustration-mrna.png": {
+    "src": "/images/illustration-mrna-640.avif",
+    "bytes": 6614,
+    "width": 1408,
+    "avif": "/images/illustration-mrna-640.avif 640w, /images/illustration-mrna-960.avif 960w, /images/illustration-mrna.avif 1408w",
+    "webp": "/images/illustration-mrna-640.webp 640w, /images/illustration-mrna-960.webp 960w, /images/illustration-mrna.webp 1408w",
+    "fallback": "/images/illustration-mrna-960.webp"
+  },
+  "/images/portrait-students.png": {
+    "src": "/images/portrait-students-640.avif",
+    "bytes": 20210,
+    "width": 1408,
+    "avif": "/images/portrait-students-640.avif 640w, /images/portrait-students-960.avif 960w, /images/portrait-students.avif 1408w",
+    "webp": "/images/portrait-students-640.webp 640w, /images/portrait-students-960.webp 960w, /images/portrait-students.webp 1408w",
+    "fallback": "/images/portrait-students-960.webp"
+  },
+  "/images/portrait-teacher.png": {
+    "src": "/images/portrait-teacher-640.avif",
+    "bytes": 23784,
+    "width": 1408,
+    "avif": "/images/portrait-teacher-640.avif 640w, /images/portrait-teacher-960.avif 960w, /images/portrait-teacher.avif 1408w",
+    "webp": "/images/portrait-teacher-640.webp 640w, /images/portrait-teacher-960.webp 960w, /images/portrait-teacher.webp 1408w",
+    "fallback": "/images/portrait-teacher-960.webp"
+  },
+  "/images/room-aqua.png": {
+    "src": "/images/room-aqua-640.avif",
+    "bytes": 26589,
+    "width": 1408,
+    "avif": "/images/room-aqua-640.avif 640w, /images/room-aqua-960.avif 960w, /images/room-aqua.avif 1408w",
+    "webp": "/images/room-aqua-640.webp 640w, /images/room-aqua-960.webp 960w, /images/room-aqua.webp 1408w",
+    "fallback": "/images/room-aqua-960.webp"
+  },
+  "/images/room-energia.png": {
+    "src": "/images/room-energia-640.avif",
+    "bytes": 20800,
+    "width": 1408,
+    "avif": "/images/room-energia-640.avif 640w, /images/room-energia-960.avif 960w, /images/room-energia.avif 1408w",
+    "webp": "/images/room-energia-640.webp 640w, /images/room-energia-960.webp 960w, /images/room-energia.webp 1408w",
+    "fallback": "/images/room-energia-960.webp"
+  },
+  "/images/room-gaia.png": {
+    "src": "/images/room-gaia-640.avif",
+    "bytes": 18500,
+    "width": 1408,
+    "avif": "/images/room-gaia-640.avif 640w, /images/room-gaia-960.avif 960w, /images/room-gaia.avif 1408w",
+    "webp": "/images/room-gaia-640.webp 640w, /images/room-gaia-960.webp 960w, /images/room-gaia.webp 1408w",
+    "fallback": "/images/room-gaia-960.webp"
+  },
+  "/images/room-humania.png": {
+    "src": "/images/room-humania-640.avif",
+    "bytes": 16241,
+    "width": 1408,
+    "avif": "/images/room-humania-640.avif 640w, /images/room-humania-960.avif 960w, /images/room-humania.avif 1408w",
+    "webp": "/images/room-humania-640.webp 640w, /images/room-humania-960.webp 960w, /images/room-humania.webp 1408w",
+    "fallback": "/images/room-humania-960.webp"
+  },
+  "/images/room-nexus.png": {
+    "src": "/images/room-nexus-640.avif",
+    "bytes": 21873,
+    "width": 1408,
+    "avif": "/images/room-nexus-640.avif 640w, /images/room-nexus-960.avif 960w, /images/room-nexus.avif 1408w",
+    "webp": "/images/room-nexus-640.webp 640w, /images/room-nexus-960.webp 960w, /images/room-nexus.webp 1408w",
+    "fallback": "/images/room-nexus-960.webp"
+  },
+  "/images/room-vita.png": {
+    "src": "/images/room-vita-640.avif",
+    "bytes": 11596,
+    "width": 1408,
+    "avif": "/images/room-vita-640.avif 640w, /images/room-vita-960.avif 960w, /images/room-vita.avif 1408w",
+    "webp": "/images/room-vita-640.webp 640w, /images/room-vita-960.webp 960w, /images/room-vita.webp 1408w",
+    "fallback": "/images/room-vita-960.webp"
+  }
+}

@@ -1,0 +1,22 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Base Firestore DÉDIÉE `chronos` (jamais `(default)`, qui appartient aux autres applications).
+    // CHRONOS est backend-only : aucun client n'y accède. L’Admin SDK contourne ces règles : chaque
+    // endpoint doit aussi appliquer validation et autorisation côté serveur.
+    match /chronos_capsules/{document=**} { allow read, write: if false; }
+    match /chronos_commitments/{document=**} { allow read, write: if false; }
+    match /chronos_future_scenarios/{document=**} { allow read, write: if false; }
+    match /chronos_statistics/{document=**} { allow read, write: if false; }
+    match /chronos_reports/{document=**} { allow read, write: if false; }
+    match /chronos_moderators/{document=**} { allow read, write: if false; }
+    match /chronos_moderation_logs/{document=**} { allow read, write: if false; }
+    match /chronos_rate_limits/{document=**} { allow read, write: if false; }
+
+    // Configuration émulateur isolée : rien d’autre n’est accessible.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

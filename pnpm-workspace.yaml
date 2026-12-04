@@ -1,0 +1,19 @@
+pmOnFail: ignore
+
+packages:
+  - backend/functions
+
+overrides:
+  '@grpc/grpc-js': 1.14.7
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
+
+allowBuilds:
+  # Le SDK est configuré explicitement au runtime ; son postinstall peut sinon
+  # lire FIREBASE_WEBAPP_CONFIG et contacter l'API Firebase pendant l'installation.
+  '@firebase/util': false
+  esbuild: false
+  # Ce postinstall ne fait qu'émettre un avertissement de compatibilité.
+  protobufjs: false

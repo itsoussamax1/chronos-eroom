@@ -1,0 +1,129 @@
+{
+  "base": "http://localhost:3211",
+  "date": "2026-12-04T01:13:23.370Z",
+  "browser": "158.0.8127.38",
+  "rows": [
+    {
+      "step": 1,
+      "page": "/",
+      "level": 0,
+      "bytes": 366280,
+      "budget": null,
+      "ok": true,
+      "cdpBytes": 368911,
+      "cached": 0,
+      "unmeasured": 0
+    },
+    {
+      "step": 2,
+      "page": "/musee",
+      "level": 1,
+      "bytes": 27521,
+      "budget": 244186.66666666666,
+      "ok": true,
+      "cdpBytes": 28084,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 3,
+      "page": "/salles/gaia",
+      "level": 2,
+      "bytes": 16413,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 16717,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 4,
+      "page": "/",
+      "level": 3,
+      "bytes": 8156,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 8330,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 5,
+      "page": "/musee",
+      "level": 4,
+      "bytes": 8637,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 8811,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 6,
+      "page": "/terre",
+      "level": 4,
+      "bytes": 20741,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 21045,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 7,
+      "page": "/",
+      "level": 4,
+      "bytes": 8156,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 8330,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 8,
+      "page": "/musee",
+      "level": 4,
+      "bytes": 8637,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 8811,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 9,
+      "page": "/labo",
+      "level": 4,
+      "bytes": 26840,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 27151,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 10,
+      "page": "/archives-humaines",
+      "level": 4,
+      "bytes": 13386,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 13688,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 11,
+      "page": "/exposition/grande-muraille-verte",
+      "level": 4,
+      "bytes": 44170,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 44620,
+      "cached": 2,
+      "unmeasured": 0
+    }
+  ],
+  "errors": []
+}

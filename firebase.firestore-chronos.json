@@ -1,0 +1,10 @@
+{
+  "firestore": [
+    {
+      "database": "chronos",
+      "location": "eur3",
+      "rules": "backend/firestore/chronos.rules",
+      "indexes": "backend/firestore/chronos.indexes.json"
+    }
+  ]
+}

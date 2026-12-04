@@ -1,0 +1,160 @@
+{
+  "runs": 3,
+  "generated": "2026-12-02T22:10:50.461Z",
+  "results": [
+    {
+      "mode": "simule",
+      "route": "/musee",
+      "perf": 92,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 3205,
+      "tbtMs": 133,
+      "cls": 0
+    },
+    {
+      "mode": "simule",
+      "route": "/salles/gaia",
+      "perf": 93,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 3135,
+      "tbtMs": 64,
+      "cls": 0
+    },
+    {
+      "mode": "simule",
+      "route": "/exposition/grande-muraille-verte",
+      "perf": 92,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 3268,
+      "tbtMs": 66,
+      "cls": 0
+    },
+    {
+      "mode": "simule",
+      "route": "/flux",
+      "perf": 92,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 3247,
+      "tbtMs": 68,
+      "cls": 0
+    },
+    {
+      "mode": "simule",
+      "route": "/labo",
+      "perf": 93,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 3031,
+      "tbtMs": 120,
+      "cls": 0
+    },
+    {
+      "mode": "simule",
+      "route": "/terre",
+      "perf": 80,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 3797,
+      "tbtMs": 366,
+      "cls": 0
+    },
+    {
+      "mode": "simule",
+      "route": "/capsule",
+      "perf": 91,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 3100,
+      "tbtMs": 182,
+      "cls": 0
+    },
+    {
+      "mode": "devtools",
+      "route": "/musee",
+      "perf": 97,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 1865,
+      "tbtMs": 146,
+      "cls": 0
+    },
+    {
+      "mode": "devtools",
+      "route": "/salles/gaia",
+      "perf": 96,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 1852,
+      "tbtMs": 134,
+      "cls": 0
+    },
+    {
+      "mode": "devtools",
+      "route": "/exposition/grande-muraille-verte",
+      "perf": 98,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 1866,
+      "tbtMs": 114,
+      "cls": 0
+    },
+    {
+      "mode": "devtools",
+      "route": "/flux",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 1871,
+      "tbtMs": 224,
+      "cls": 0
+    },
+    {
+      "mode": "devtools",
+      "route": "/labo",
+      "perf": 98,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 1901,
+      "tbtMs": 92,
+      "cls": 0
+    },
+    {
+      "mode": "devtools",
+      "route": "/terre",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 1980,
+      "tbtMs": 211,
+      "cls": 0
+    },
+    {
+      "mode": "devtools",
+      "route": "/capsule",
+      "perf": 98,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "lcpMs": 1836,
+      "tbtMs": 101,
+      "cls": 0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Parcours et routes
+Routes constatées dans v0 : /, /musee, /salles/[slug], /exposition/[id], /flux, /labo, /terre, /archives-humaines, /capsule, /passeport, /final. Conserver ces routes ; éviter une migration vers des URLs anglaises. Lien direct valide vers chaque page, 404 compréhensible pour identifiant absent.
+Parcours principal : intro (signal, voyage, anomalie, mission) → hall → salle → exposition → restaurer → timeline → Future Lab → retour au hall transformé → capsule locale → conclusion. Le visiteur peut explorer librement sans suivre l'ordre. Une visite guidée facultative fournit une version courte.
+Mobile : portail et salles en liste lisible, timeline verticale, budget et résultats empilés, carte doublée d'une liste. Les contrôles ne reposent pas sur hover. Sauvegarde locale et reprise après actualisation ; échec du stockage = message non bloquant. Une animation passée ne doit pas supprimer le contenu narratif.

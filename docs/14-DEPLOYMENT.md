@@ -1,0 +1,4 @@
+# Livraison
+Vercel : importer dépôt autorisé, vérifier root et build Next.js. Prévisualisation puis production après validation. Contrôler routes directes, médias, métadonnées, mobile, erreurs et absence de secrets. Configurer URL d'API publique seulement si backend activé. Prévoir rollback vers dernier déploiement stable.
+Firebase : projet dédié, région choisie après vérification, émulateurs pour tests, règles restrictives, compte service minimal, secrets serveur, quotas et maxInstances, CORS origine Vercel autorisée, budget surveillé. Déployer uniquement les fonctions/règles nécessaires après autorisation. Tester health et soumission avec données fictives puis nettoyer. Si indisponible, couper le partage : musée et capsule locale restent utilisables.
+Ne pas supposer qu'un projet cloud ou un domaine est créé. Vérifier règlement, limites de services et tarifs réels avant dépenses. Conserver URL publique et instructions de reproduction pour jury.

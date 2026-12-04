@@ -1,0 +1,25 @@
+{
+  "functions": [
+    {
+      "source": "backend/functions",
+      "codebase": "chronos",
+      "runtime": "nodejs24",
+      "ignore": [
+        "node_modules",
+        "src",
+        "test",
+        "scripts",
+        "coverage",
+        "tsconfig*.json",
+        "vitest.config.ts",
+        "eslint.config.js",
+        "*.log",
+        "*.local",
+        ".env.local"
+      ],
+      "predeploy": [
+        "pnpm --dir backend/functions check"
+      ]
+    }
+  ]
+}

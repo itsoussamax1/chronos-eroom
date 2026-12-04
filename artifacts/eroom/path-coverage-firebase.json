@@ -1,0 +1,184 @@
+{
+  "base": "https://chronos-2046-mf6jt--eroom-verif-rp8ekmj5.web.app",
+  "date": "2026-12-04T02:21:29.955Z",
+  "browser": "158.0.8127.38",
+  "rows": [
+    {
+      "step": 1,
+      "page": "/musee",
+      "level": 0,
+      "bytes": 269850,
+      "budget": null,
+      "ok": true,
+      "cdpBytes": 271353,
+      "cached": 0,
+      "unmeasured": 0
+    },
+    {
+      "step": 2,
+      "page": "/salles/aqua",
+      "level": 1,
+      "bytes": 46835,
+      "budget": 179900,
+      "ok": true,
+      "cdpBytes": 47107,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 3,
+      "page": "/flux",
+      "level": 2,
+      "bytes": 17330,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 17549,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 4,
+      "page": "/catalogue",
+      "level": 3,
+      "bytes": 11285,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 11417,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 5,
+      "page": "/exposition/cadre-kunming-montreal",
+      "level": 4,
+      "bytes": 39406,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 39640,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 6,
+      "page": "/catalogue",
+      "level": 4,
+      "bytes": 7560,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 7608,
+      "cached": 1,
+      "unmeasured": 0
+    },
+    {
+      "step": 7,
+      "page": "/exposition/canopee-sahelienne",
+      "level": 4,
+      "bytes": 7998,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 8058,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 8,
+      "page": "/catalogue",
+      "level": 4,
+      "bytes": 7560,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 7611,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 9,
+      "page": "/exposition/accord-de-paris",
+      "level": 4,
+      "bytes": 8055,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 8104,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 10,
+      "page": "/catalogue",
+      "level": 4,
+      "bytes": 7560,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 7619,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 11,
+      "page": "/exposition/ignition-fusion",
+      "level": 4,
+      "bytes": 8020,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 8068,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 12,
+      "page": "/passeport",
+      "level": 4,
+      "bytes": 14600,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 14747,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 13,
+      "page": "/capsule",
+      "level": 4,
+      "bytes": 19278,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 19417,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 14,
+      "page": "/final",
+      "level": 4,
+      "bytes": 13160,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 13305,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 15,
+      "page": "/batisseurs",
+      "level": 4,
+      "bytes": 13571,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 13717,
+      "cached": 2,
+      "unmeasured": 0
+    },
+    {
+      "step": 16,
+      "page": "/salles/vita",
+      "level": 4,
+      "bytes": 7930,
+      "budget": 50000,
+      "ok": true,
+      "cdpBytes": 7990,
+      "cached": 2,
+      "unmeasured": 0
+    }
+  ],
+  "errors": []
+}
